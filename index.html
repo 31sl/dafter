@@ -936,6 +936,7 @@ box-shadow:inset 0 0 80px rgba(0,0,0,.6)}
     <p style="margin:14px 0 0;font-size:14px">اخترت الاسم الغلط؟ <button type="button" id="resetMe" style="color:var(--rose);font-weight:700;min-height:36px">غيّر مين أنا</button></p>
     <p style="margin:12px 0 0"><label class="ghost" style="display:block;text-align:center;padding:10px;border-radius:16px;border:1px solid var(--line)">📥 استيراد نسخة من الموقع القديم<input type="file" id="impF" accept=".json,application/json" hidden></label><span id="impT" class="ex" style="display:block;margin-top:6px"></span></p>
     <p style="margin:12px 0 0"><label class="ghost" style="display:block;text-align:center;padding:10px;border-radius:16px;border:1px solid var(--line)">🎨 رفع صور وفيديوهات التصميم<input type="file" id="desF" multiple accept="image/*,video/*" hidden></label><span id="desT" class="ex" style="display:block;margin-top:6px"></span></p>
+    <p style="margin:12px 0 0"><button type="button" class="ghost" id="pushBtn" style="width:100%;padding:10px;border-radius:16px;border:1px solid var(--line)">🔔 فعّل الإشعارات</button><span id="pushT" class="ex" style="display:block;margin-top:6px"></span></p>
     <p style="margin:10px 0 0"><button type="button" class="ghost" style="width:100%" onclick="__logout()">تسجيل خروج</button></p>
   </form>
 </div>
@@ -1776,6 +1777,14 @@ async function claim(k){
 }
 
 $('desF').onchange=async e=>{const fs=[...e.target.files];if(!fs.length)return;const T=$('desT'),sb=window.__sb;let n=0,bad=0;for(const f of fs){T.textContent=`نرفع ${++n} من ${fs.length}…`;const r=await sb.storage.from('photos').upload('design/'+f.name,f,{contentType:f.type||undefined,upsert:true});if(r.error)bad++}T.textContent=`تم ✓ ${fs.length-bad} ملف${bad?` (${bad} ما انرفع)`:''}. بنحدّث الصفحة…`;try{navigator.serviceWorker.controller&&navigator.serviceWorker.controller.postMessage({type:'clearblobs'})}catch(er){}setTimeout(()=>location.reload(),1500)};
+const VAPID='BFyI3wv3LSaOcPFL88jl36iMjyxwkSk400XhoyrcDOSji7YuNIGb03QiYZuWz3974Ow4fa_-o-zh1Ljng81AMns';
+function vKey(s){const p='='.repeat((4-s.length%4)%4),b=atob((s+p).replace(/-/g,'+').replace(/_/g,'/'));return Uint8Array.from(b,c=>c.charCodeAt(0))}
+const pushOk=()=>('serviceWorker' in navigator)&&('PushManager' in window)&&('Notification' in window);
+async function pushSave(s){const sb=window.__sb,{data:{user}}=await sb.auth.getUser();if(!user)throw new Error('nouser');const{error}=await sb.from('push_subs').upsert({endpoint:s.endpoint,user_id:user.id,sub:s.toJSON()});if(error)throw error}
+async function pushInit(){const B=$('pushBtn'),T=$('pushT');if(!B)return;if(!pushOk()){B.disabled=true;T.textContent=/iphone|ipad/i.test(navigator.userAgent)&&!navigator.standalone?'افتح الدفتر من أيقونته في الشاشة الرئيسية عشان تشتغل الإشعارات':'جهازك ما يدعم الإشعارات';return}
+ if(Notification.permission==='granted'){try{const r=await navigator.serviceWorker.ready,s=await r.pushManager.getSubscription();if(s){await pushSave(s);B.textContent='🔔 الإشعارات شغّالة ✓'}}catch(e){}}}
+$('pushBtn').onclick=async()=>{const B=$('pushBtn'),T=$('pushT');if(!pushOk()){pushInit();return}try{T.textContent='لحظة…';const perm=await Notification.requestPermission();if(perm!=='granted'){T.textContent='ما سمحت بالإشعارات. تقدر تفعّلها من إعدادات الجوال';return}const r=await navigator.serviceWorker.ready;let s=await r.pushManager.getSubscription();if(!s)s=await r.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:vKey(VAPID)});await pushSave(s);B.textContent='🔔 الإشعارات شغّالة ✓';T.textContent='تم ✓ بتوصلك الإشعارات على هذا الجوال'}catch(e){T.textContent='ما اشتغلت، جرّب مرة ثانية'}};
+setTimeout(pushInit,2500);
 $('impF').onchange=async e=>{const f=e.target.files[0];if(!f)return;const T=$('impT');let x;try{x=JSON.parse(await f.text())}catch(er){T.textContent='الملف مو صحيح';return}if(!x||x.app!=='dafter'){T.textContent='هذا مو ملف دفترنا';return}
  const sb=window.__sb,ids=Object.keys(x.photos||{});let n=0,bad=0;
  for(const id of ids){T.textContent=`نرفع الصور ${++n} من ${ids.length}…`;try{const b=await (await fetch(x.photos[id])).blob();const r=await sb.storage.from('photos').upload(id,b,{contentType:b.type||'image/jpeg',upsert:true});if(r.error)bad++}catch(er){bad++}}
