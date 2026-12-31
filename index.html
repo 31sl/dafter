@@ -610,12 +610,64 @@ box-shadow:inset 0 0 80px rgba(0,0,0,.6)}
 #intro.go .tx p{opacity:.85}
 #intro .skip{position:absolute;top:max(16px,env(safe-area-inset-top));inset-inline-start:16px;z-index:6;color:rgba(255,255,255,.65);font-size:13px;background:rgba(0,0,0,.35);border-radius:99px;padding:6px 12px}
 #intro.out{opacity:0;transform:scale(1.06);transition:opacity 1.2s,transform 1.2s}
+.nyc{background:radial-gradient(120% 140% at 85% 10%,#6b1a10,#2e0608 60%,var(--card));border-color:rgba(243,213,138,.55)}
+.nyc .ic,.nyw .ic{font:400 24px/1 sans-serif}
+.nyw .ic{font:700 20px/1 sans-serif;color:#230402}
+.nyc .nyh{display:block;margin-top:3px;color:#f3d58a!important;font-weight:600}
+.nyc .nycd{display:block;margin-top:6px;font:700 13px 'El Messiri';color:#d9bc84;font-style:normal}
+.nyc .nycd i{font:700 22px/1 'Amiri';font-style:normal;letter-spacing:1px;color:#fff3d6;direction:ltr;display:inline-block}
+.nyc.open{animation:nyGlow 2s ease-in-out infinite}
+@keyframes nyGlow{50%{box-shadow:0 0 0 2px rgba(243,213,138,.5),0 0 30px rgba(243,213,138,.35)}}
+.nyhd{font-size:46px;line-height:1;margin:6px 0 2px}
+.nycbig{font:700 40px/1.1 'Amiri';color:#fff3d6;direction:ltr;margin:12px 0 14px;text-shadow:0 0 24px rgba(233,200,140,.45)}
+#nyTx{min-height:170px;line-height:1.8;text-align:start}
+.nyenv{position:relative;margin:18px auto 6px;width:min(78vw,300px);aspect-ratio:1.4;border-radius:14px;background:linear-gradient(160deg,#f4e6cc,#e3cda5);box-shadow:0 22px 50px rgba(0,0,0,.55);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:12px;color:#5a1218;cursor:pointer;overflow:hidden;transition:transform .6s,opacity .6s}
+.nyenv .nyfl{position:absolute;top:0;inset-inline:0;height:62%;background:linear-gradient(160deg,#ead7b2,#d6bb8b);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .7s;z-index:1}
+.nyenv{background:linear-gradient(to top right,transparent calc(50% - 1px),rgba(120,70,30,.25) 50%,transparent calc(50% + 1px)) left bottom/50% 60% no-repeat,linear-gradient(to top left,transparent calc(50% - 1px),rgba(120,70,30,.25) 50%,transparent calc(50% + 1px)) right bottom/50% 60% no-repeat,linear-gradient(160deg,#f4e6cc,#e3cda5)}
+.nyenv .nyfl{background:linear-gradient(170deg,#e2c995,#c9a86f)!important;filter:drop-shadow(0 3px 3px rgba(0,0,0,.25))}
+.nyenv .seal{position:absolute;left:50%;top:58%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#b5303a,#7a141c);color:#f3d58a;display:grid;place-items:center;font:700 20px/1 sans-serif;font-style:normal;box-shadow:0 4px 12px rgba(0,0,0,.4);z-index:3;transition:opacity .3s}
+.nyenv.opening .seal{opacity:0}
+.nyenv b{margin-top:0}
+.nyenv b{font:700 22px 'Amiri';position:relative;z-index:2}
+.nyenv span{font:600 13px 'El Messiri';opacity:.75;position:relative;z-index:2}
+.nyenv:not(.lock){animation:nyWob 2.4s ease-in-out infinite}
+@keyframes nyWob{0%,100%{transform:rotate(-1.5deg)}50%{transform:rotate(1.5deg) translateY(-4px)}}
+.nyenv.lock{cursor:default;filter:saturate(.7) brightness(.85)}
+.nyenv.opening .fl{transform:rotateX(180deg)}
+.nyenv.opening{transform:translateY(30px) scale(.9);opacity:0}
+.nypaper{margin:14px auto 4px;background:#f6ecd9;color:#3c0a0e;border-radius:6px;padding:26px 20px 22px;text-align:start;box-shadow:0 24px 60px rgba(0,0,0,.55);background-image:repeating-linear-gradient(transparent 0 33px,rgba(143,29,37,.12) 33px 34px);animation:nyUp .8s cubic-bezier(.2,.9,.3,1.1) both}
+.nypaper small{display:block;text-align:center;font:700 14px 'El Messiri';color:#8f1d25;margin-bottom:10px;letter-spacing:1px}
+.nypaper .tx{font:500 19px/34px 'Amiri',serif;white-space:pre-wrap;word-break:break-word}
+.nypaper .nysg{margin-top:14px;text-align:end;font:700 20px 'Amiri';color:#8f1d25}
+@keyframes nyUp{from{opacity:0;transform:translateY(40px) scale(.95)}}
+#nyCel{position:fixed;inset:0;z-index:92;background:radial-gradient(ellipse at 50% 40%,rgba(80,10,12,.85),rgba(12,1,2,.96));display:grid;place-items:center;text-align:center;padding:24px}
+#nyCel.hide{display:none}
+#nyCel .in{animation:nyUp 1s .3s both;display:flex;flex-direction:column;align-items:center;width:min(86vw,360px)}
+#nyCel small{font:600 20px 'El Messiri';color:#d9bc84}
+#nyCel .yy{font:700 clamp(110px,34vw,170px)/1 'Amiri';background:linear-gradient(180deg,#fff3d6,#e7c27c 62%,#b8853e);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 40px rgba(233,200,140,.5));margin:6px 0}
+#nyCel p{font:600 22px 'El Messiri';color:#f6e8dc;margin:0 0 20px}
+#nyCel .ghost{width:100%;min-height:48px;border-radius:16px;color:var(--ink)}
+#fwc{position:fixed;inset:0;width:100vw;height:100vh;z-index:96;pointer-events:none;display:none}
+#wrap .wnyb{position:relative;z-index:3;margin-top:22px;background:linear-gradient(145deg,#f3d58a,#c99a52);color:#230402;font:700 16px 'El Messiri';border-radius:99px;padding:12px 22px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+#wrap .wcol{display:grid;gap:8px;width:min(86vw,360px);margin-top:16px}
+#wrap .wcol.c9,#wrap .wcol.c6{grid-template-columns:repeat(3,1fr)}
+#wrap .wcol.c3{grid-template-columns:repeat(3,1fr)}
+#wrap .wcol div{aspect-ratio:1;border-radius:10px;overflow:hidden;background:#2a0705;border:3px solid #f4ead8;transform:rotate(var(--r));box-shadow:0 10px 24px rgba(0,0,0,.55)}
+#wrap .wcol img{width:100%;height:100%;object-fit:cover;display:block}
+.wys{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.wys button{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--gold)}
+
+.nyb{display:block;width:100%;min-height:52px;border-radius:16px;background:linear-gradient(145deg,#f3d58a,#c99a52);color:#230402;font:700 17px 'El Messiri';box-shadow:0 10px 26px rgba(0,0,0,.35);margin-top:10px}
+.nyb:disabled{opacity:.6}
+.nyb2{display:block;width:100%;min-height:48px;border-radius:16px;background:transparent;border:1.5px solid rgba(233,200,140,.45);color:#f2dfc6;font:600 16px 'El Messiri';margin-top:10px}
+
 </style>
 <main>
 <section id="v-home">
   <div class="evs" id="evs"></div>
   <div class="tally" id="tally"></div>
   <div id="appts"></div>
+  <div id="nyBox"></div>
   <button class="alert hide" id="letter"></button>
   <button class="alert hide" id="todo"></button>
   <div id="otd"></div>
@@ -721,7 +773,7 @@ box-shadow:inset 0 0 80px rgba(0,0,0,.6)}
 .ac.off{opacity:.4;filter:grayscale(1)}
 </style>
 <section id="v-stats" class="hide"><div class="banner"><div class="bgi" style="background-image:url(_blob/design/us-bg.jpg);background-position:center 62%"></div><div class="sh2"></div><div style="position:relative;z-index:2"><h2>نحن</h2><p>قصتنا، أحلامنا، ورسايلنا للمستقبل</p></div></div><div class="utabs"><button data-utab="story" class="on">قصتنا</button><button data-utab="tasks">مهماتنا</button><button data-utab="album">ألبومنا</button><button data-utab="dreams">أحلامنا</button><button data-utab="songs">أغانينا</button><button data-utab="caps">كبسولات</button></div>
-<div id="u-story"><button class="wrapbtn" id="wrapBtn"><span class="pc"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><div><b>ملخص سنتنا</b><span>قصة سنتكم بالأرقام، زي فيلم قصير</span></div></button><div id="stats"></div></div>
+<div id="u-story"><button class="wrapbtn" id="wrapBtn"><span class="pc"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><div><b id="wrapT">ملخص سنتنا</b><span>قصة سنتكم بالأرقام، زي فيلم قصير</span></div></button><div class="wys" id="wrapYs"></div><div id="stats"></div></div>
 <div id="u-tasks" class="hide"><div id="tlog"></div></div>
 <div id="u-album" class="hide"><label class="upl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><span id="uplT">أضف صور (تقدر تختار أكثر من وحدة)</span><input type="file" id="alb-in" accept="image/*" multiple></label><div id="album"></div></div>
 <div id="u-dreams" class="hide"><p class="ex" style="margin-bottom:8px">أحلام وأشياء نبي نسويها مع بعض. اشطبوها لما تتحقق.</p><form class="addrow" id="drForm"><input id="dr-text" autocomplete="off" placeholder="مثلاً: نسافر لليابان" aria-label="حلم جديد"><button>أضف</button></form><div id="dreams"></div></div>
@@ -955,6 +1007,8 @@ box-shadow:inset 0 0 80px rgba(0,0,0,.6)}
 
 <div class="ov center hide" id="apOv" role="dialog" aria-modal="true" aria-labelledby="apT"><form class="box" id="apForm"><button type="button" class="xb" data-close="apOv" aria-label="إغلاق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button><h2 id="apT">موعد جديد</h2><p>سفرة، حفلة، موعد… وبيعد لكم تنازلياً</p><label>وش الموعد؟<input id="ap-t" maxlength="60" autocomplete="off" placeholder="مثلاً: سفرتنا لأبها"></label><div class="row2"><label>التاريخ<input type="date" id="ap-d"></label><label>الوقت (اختياري)<input type="time" id="ap-h"></label></div><div class="acts"><button type="submit" class="pri">أضف الموعد</button><button type="button" class="ghost" data-close="apOv">إلغاء</button></div></form></div>
 <div class="ov center hide" id="spyOv" role="dialog" aria-modal="true" aria-label="كشفتك"><div class="box" id="spyBox"></div></div>
+<div class="ov center hide" id="nyOv" role="dialog" aria-modal="true" aria-label="رسائل رأس السنة"><div class="box" id="nyBoxIn"></div></div>
+<div id="nyCel" class="hide" role="dialog" aria-modal="true" aria-label="سنة جديدة"></div>
 <div class="ov center hide" id="qzOv" role="dialog" aria-modal="true" aria-label="من يعرف الثاني أكثر"><div class="box" id="qzBox"></div></div>
 
 <div class="ov center hide" id="pickOv" role="dialog" aria-modal="true" aria-labelledby="pickH">
@@ -1122,7 +1176,61 @@ function renderDreams(){const L=[...dreams].sort((x,y)=>(x.done?1:0)-(y.done?1:0
 const LK='<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>',UL='<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 7.5-2"/></svg>';
 function renderCaps(){
  const td=today(),L=[...caps].sort((x,y)=>(x.openAt||'').localeCompare(y.openAt||''));
- $('caps').innerHTML=L.length?L.map(c=>{const op=c.openAt<=td,left=Math.round((pd(c.openAt)-pd(td))/864e5);return`<button class="cap${op?' open':''}" data-cap="${esc(c.id)}"><div class="ci">${op?UL:LK}</div><div><b>${op?'انفتحت! من '+esc(nm(c.by)):'كبسولة من '+esc(nm(c.by))}</b><small>${op?'اضغط عشان تقرأ':'تنفتح بعد '+left+' يوم · '+esc(fdate(c.openAt))}</small></div>${op&&capOpen[c.id]?`<div class="txt">${esc(c.text)}</div>`:''}</button>`}).join(''):empty('ما فيه كبسولات','اكتبوا رسالة لأنفسكم في المستقبل')}
+ $('caps').innerHTML=nyArchive()+(L.length?L.map(c=>{const op=c.openAt<=td,left=Math.round((pd(c.openAt)-pd(td))/864e5);return`<button class="cap${op?' open':''}" data-cap="${esc(c.id)}"><div class="ci">${op?UL:LK}</div><div><b>${op?'انفتحت! من '+esc(nm(c.by)):'كبسولة من '+esc(nm(c.by))}</b><small>${op?'اضغط عشان تقرأ':'تنفتح بعد '+left+' يوم · '+esc(fdate(c.openAt))}</small></div>${op&&capOpen[c.id]?`<div class="txt">${esc(c.text)}</div>`:''}</button>`}).join(''):empty('ما فيه كبسولات','اكتبوا رسالة لأنفسكم في المستقبل'))}
+
+/* ---------- new year letters ---------- */
+let nyl={};
+const nyAt=Y=>new Date(Y,0,1,0,0,0).getTime(),nyOpen=Y=>Date.now()>=nyAt(Y);
+const nyCur=()=>{const n=new Date();return n.getMonth()===0&&n.getDate()<=7?n.getFullYear():n.getFullYear()+1};
+const nyShow=()=>{const n=new Date();return n.getMonth()===11||(n.getMonth()===0&&n.getDate()<=7)};
+const wrapShow=()=>{const n=new Date();return(n.getMonth()===11&&n.getDate()>=20)||n.getMonth()===0};
+const two=n=>String(n).padStart(2,'0');
+function nyLeft(Y){const ms=Math.max(0,nyAt(Y)-Date.now()),s=Math.floor(ms/1000);return{d:Math.floor(s/86400),t:`${two(Math.floor(s%86400/3600))}:${two(Math.floor(s%3600/60))}:${two(s%60)}`,ms}}
+function renderNY(){
+ const el=$('nyBox');if(!el)return;if(!db||!me){el.innerHTML='';return}
+ let h='';const o=other();
+ if(wrapShow()&&wrapYears().includes(wrapYear()))h+=`<button class="qzc nyw" data-wrapgo="${wrapYear()}"><span class="ic">▶</span><div><b>ملخص سنتنا ${wrapYear()}</b><span>قصة سنتكم بالأرقام، زي فيلم قصير</span></div></button>`;
+ if(nyShow()){const Y=nyCur(),mine=nyl[Y+'_'+me],his=nyl[Y+'_'+o];
+  if(!nyOpen(Y)){const L=nyLeft(Y);h+=`<button class="qzc nyc" data-nyw="${Y}"><span class="ic">💌</span><div><b>رسائل رأس السنة ${Y}</b><span>${mine?`رسالتك لـ${esc(nm(o))} جاهزة ومقفلة ✓`:`اكتب رسالة لـ${esc(nm(o))}، تنفتح الساعة ١٢ بالضبط`}</span>${his?`<span class="nyh">🔒 ${esc(nm(o))} ${isF(o)?'كتبت':'كتب'} لك رسالة</span>`:''}<em class="nycd">${L.d>0?`تنفتح بعد ${L.d} يوم`:`<i data-nycd="${Y}">${L.t}</i>`}</em></div></button>`}
+  else if(his){const rd=LS.get('nyr'+Y,false);h+=`<button class="qzc nyc open" data-nyr="${Y}"><span class="ic">💌</span><div><b>${rd?`رسالة ${esc(nm(o))} لك`:`رسالة ${esc(nm(o))} انفتحت!`}</b><span>${rd?'اقرأها مرة ثانية':'اضغط وافتحها 🤍'}</span></div></button>`}
+ }
+ el.innerHTML=h;
+}
+setInterval(()=>{document.querySelectorAll('[data-nycd]').forEach(e=>{const Y=+e.dataset.nycd,L=nyLeft(Y);e.textContent=L.t;if(L.ms<=0)renderNY()});const ce=$('nyCdBig');if(ce){const Y=+ce.dataset.y,L=nyLeft(Y);ce.textContent=L.d>0?`${L.d} يوم و ${L.t}`:L.t}
+ if(me&&db&&nyShow()){const Y=nyCur();if(nyOpen(Y)&&!LS.get('nyc'+Y,false)&&Date.now()-nyAt(Y)<7*864e5&&document.visibilityState==='visible'&&$('wrap').classList.contains('hide'))nyCelebrate(Y)}},1000);
+function nyWrite(Y){const o=other(),mine=nyl[Y+'_'+me],his=nyl[Y+'_'+o],L=nyLeft(Y);
+ $('nyBoxIn').innerHTML=`<button type="button" class="xb" data-close="nyOv" aria-label="إغلاق">✕</button><div class="nyhd">💌</div><h2 style="font:700 24px 'El Messiri';color:var(--gold);margin:4px 0">رسالتك لرأس السنة ${Y}</h2>
+ <p class="ex">اكتبها الحين وتنقفل. ${esc(nm(o))} ما ${isF(o)?'تقدر تقراها':'يقدر يقراها'} إلا لما تدخل سنة ${Y}، الساعة ١٢:٠٠ بالضبط.</p>
+ <div class="nycbig" id="nyCdBig" data-y="${Y}">${L.d>0?`${L.d} يوم و ${L.t}`:L.t}</div>
+ <textarea id="nyTx" maxlength="3000" rows="8" placeholder="اكتب لـ${esc(nm(o))} من قلبك… وش تتمنى له؟ وش أحلى شي صار هالسنة؟">${esc(mine?.text||'')}</textarea>
+ <button class="nyb" id="nySave" style="width:100%;margin-top:10px">${mine?'احفظ التعديل 🔒':'احفظ واقفلها 🔒'}</button>
+ ${mine?`<p class="ex" style="margin-top:8px">تقدر تعدّلها لين الساعة ١٢</p>`:''}
+ ${his?`<div class="nyenv lock"><div class="nyfl"></div><i class="seal">♥</i><b>من ${esc(nm(o))}</b><span>🔒 مقفلة لين الساعة ١٢</span></div>`:`<p class="ex" style="margin-top:14px">${esc(nm(o))} ${isF(o)?'ما كتبت':'ما كتب'} لك رسالة للحين</p>`}`;
+ open('nyOv');
+ $('nySave').onclick=async()=>{const t=$('nyTx').value.trim();if(!t){toast('اكتب رسالتك أول');return}if(nyOpen(Y)){toast('خلاص دخلت السنة، ما يمديك تعدّل');return}const b=$('nySave');b.disabled=true;try{const d={id:Y+'_'+me,y:Y,by:me,text:t.slice(0,3000),at:Date.now()};await db.doc('nyl/'+Y+'_'+me).set(d);nyl[Y+'_'+me]=d;toast('انحفظت وانقفلت 🔒');burst(b,18,true);buzz([15,30,15]);close('nyOv');renderNY()}catch(e){toast('ما انحفظت، جرّب مرة ثانية');b.disabled=false}};
+}
+function nyRead(Y,from){from=from||other();const L=nyl[Y+'_'+from];if(!L)return;const mine=nyl[Y+'_'+me];
+ $('nyBoxIn').innerHTML=`<button type="button" class="xb" data-close="nyOv" aria-label="إغلاق">✕</button><div class="nyenv" id="nyEnv"><div class="nyfl"></div><i class="seal">♥</i><b>من ${esc(nm(from))}</b><span>اضغط وافتح الظرف</span></div><div class="nypaper hide" id="nyPaper"><small>رأس السنة ${Y}</small><div class="tx">${esc(L.text)}</div><div class="nysg">— ${esc(nm(from))} 🤍</div></div>${from!==me&&mine?`<button class="nyb2 hide" id="nyMine" style="width:100%;margin-top:12px">وهذي رسالتك أنت</button>`:''}`;
+ open('nyOv');
+ $('nyEnv').onclick=()=>{const e=$('nyEnv');e.classList.add('opening');buzz([20,40,20]);fireworks(4500);setTimeout(()=>{e.classList.add('hide');$('nyPaper').classList.remove('hide');$('nyMine')?.classList.remove('hide');burst($('nyPaper'),30,true)},700);if(from!==me){LS.set('nyr'+Y,true);renderNY()}};
+ if($('nyMine'))$('nyMine').onclick=()=>nyRead(Y,me);
+}
+function nyCelebrate(Y){LS.set('nyc'+Y,true);const o=other(),his=nyl[Y+'_'+o];const c=$('nyCel');
+ c.innerHTML=`<div class="in"><small>كل عام وأنت بخير</small><div class="yy">${Y}</div><p>يا ${esc(nm(me))} 🤍</p>${his?`<button class="nyb" id="nyCelGo">💌 افتح رسالة ${esc(nm(o))}</button>`:''}<button class="nyb2" id="nyCelX" style="margin-top:10px">${his?'بعدين':'يلا'}</button></div>`;
+ c.classList.remove('hide');buzz([30,60,30,60,30]);fireworks(9000);
+ $('nyCelX').onclick=()=>c.classList.add('hide');if($('nyCelGo'))$('nyCelGo').onclick=()=>{c.classList.add('hide');nyRead(Y)};renderNY()}
+function fireworks(ms){if(calm())return;let cv=$('fwc');if(!cv){cv=document.createElement('canvas');cv.id='fwc';document.body.appendChild(cv)}const x=cv.getContext('2d'),dpr=Math.min(2,devicePixelRatio||1);cv.width=innerWidth*dpr;cv.height=innerHeight*dpr;x.scale(dpr,dpr);cv.style.display='block';
+ const C=['#f3d58a','#e9c88c','#fff3d6','#c9333f','#ff8fa3','#ffffff'],P=[],R=[];const end=performance.now()+ms;let last=0;
+ const boom=(px,py)=>{const col=C[Math.floor(Math.random()*C.length)],n=70+Math.floor(Math.random()*40);for(let i=0;i<n;i++){const a=Math.random()*Math.PI*2,s=1.5+Math.random()*4.5;P.push({x:px,y:py,vx:Math.cos(a)*s,vy:Math.sin(a)*s,l:1,c:Math.random()<.2?'#fff':col})}};
+ const f=t=>{x.globalCompositeOperation='destination-out';x.fillStyle='rgba(0,0,0,.22)';x.fillRect(0,0,innerWidth,innerHeight);x.globalCompositeOperation='lighter';
+  if(t<end&&t-last>420){last=t;R.push({x:innerWidth*(.15+Math.random()*.7),y:innerHeight,vy:-(9+Math.random()*4),ty:innerHeight*(.15+Math.random()*.35)})}
+  for(let i=R.length-1;i>=0;i--){const r=R[i];r.y+=r.vy;r.vy+=.12;x.fillStyle='#fff3d6';x.beginPath();x.arc(r.x,r.y,2.2,0,7);x.fill();if(r.y<=r.ty||r.vy>=0){boom(r.x,r.y);R.splice(i,1)}}
+  for(let i=P.length-1;i>=0;i--){const p=P[i];p.x+=p.vx;p.y+=p.vy;p.vy+=.06;p.vx*=.985;p.vy*=.985;p.l-=.013;if(p.l<=0){P.splice(i,1);continue}x.globalAlpha=p.l;x.fillStyle=p.c;x.beginPath();x.arc(p.x,p.y,1.8,0,7);x.fill()}x.globalAlpha=1;
+  if(t<end||P.length||R.length)requestAnimationFrame(f);else{x.clearRect(0,0,innerWidth,innerHeight);cv.style.display='none'}};
+ requestAnimationFrame(f)}
+function nyArchive(){const now=new Date().getFullYear()+1,list=Object.values(nyl).filter(l=>nyOpen(l.y)).sort((a,b)=>b.y-a.y||(a.by>b.by?1:-1));
+ const nx=nyCur()<=new Date().getFullYear()?new Date().getFullYear()+1:nyCur();
+ return`<h3 class="secT">رسائل رأس السنة</h3><button class="qzc nyc" data-nyw="${nx}" style="margin-top:6px"><span class="ic">💌</span><div><b>${nyl[nx+'_'+me]?'عدّل رسالتك لرأس السنة '+nx:'اكتب رسالة لرأس السنة '+nx}</b><span>تنقفل وما تنفتح إلا الساعة ١٢ ليلة رأس السنة</span></div></button>${list.map(l=>`<button class="cap open" data-nyrd="${l.y}|${l.by}"><div class="ci">💌</div><div><b>${l.y} · من ${esc(nm(l.by))}</b><small>اضغط عشان تقراها</small></div></button>`).join('')}`}
 
 /* ---------- music ---------- */
 const Music={ctx:null,on:false,
@@ -1143,32 +1251,59 @@ document.addEventListener('visibilitychange',()=>{if(!Music.ctx)return;if(docume
 
 /* ---------- year wrap ---------- */
 let wI=0,wS=[],wT=null;
-function buildWrap(){
- const y=new Date().getFullYear(),done=items.filter(i=>i.status!=='wish'&&!i.sample),Y=done.filter(i=>(i.date||'').startsWith(String(y))),D=Y.length?Y:done,R=D.filter(both);
+const wrapYear=()=>{const n=new Date();return n.getMonth()===0?n.getFullYear()-1:n.getFullYear()};
+const iDate=i=>i.date||(i.createdAt?ds(new Date(i.createdAt)):'');
+function wrapYears(){const s=new Set();items.filter(i=>i.status!=='wish'&&!i.sample).forEach(i=>{const d=iDate(i);if(d)s.add(+d.slice(0,4))});photos.forEach(p=>{if(p.date)s.add(+p.date.slice(0,4))});return[...s].filter(y=>y<=new Date().getFullYear()).sort((a,b)=>b-a)}
+function buildWrap(y){
+ y=y||wrapYear();const Ys=String(y),inY=s=>!!s&&String(s).slice(0,4)===Ys;
+ const D=items.filter(i=>i.status!=='wish'&&!i.sample&&inY(iDate(i))),R=D.filter(both),PH=allPhotos().filter(p=>inY(p.date));
  const S=[];const P=(bg,h)=>S.push(`<div class="sl"><div class="bg"${bg?` style="background-image:url(${bg})"`:''}></div>${h}</div>`);
  const pol=(it,cls='')=>`<div class="pol ${cls}"><div class="im">${img(it)}</div><span>${esc(it.title)}</span></div>`;
  const cnt=n=>`<span class="cnt" data-n="${n}">0</span>`;
+ const vs=(x,y2,lbl)=>`<div class="vs"><div><b class="gt">${x}</b><span>${esc(nm('a'))}</span></div><i>ضد</i><div><b class="gt">${y2}</b><span>${esc(nm('b'))}</span></div></div>${lbl?`<p>${lbl}</p>`:''}`;
+ const added=k=>isF(k)?'أضافت':'أضاف';
  P('_blob/design/intro2.jpg',`<small>ملخص سنتنا</small><div class="huge gt">${y}</div><div class="nms"><b class="gt">${esc(nm('b'))}</b><img src="_blob/design/heart2.webp" alt=""><b class="gt">${esc(nm('a'))}</b></div><p>قصة سنة كاملة… في دقيقة</p>`);
- P('_blob/design/hero2.jpg',`<small>هالسنة عشنا</small><div class="huge gt">${cnt(D.length)}</div><p>ذكرى مع بعض</p><div class="cats">${Object.keys(CATS).map(k=>`<div>${IC[k]}<b>${cnt(D.filter(i=>i.cat===k).length)}</b>${CATS[k]}</div>`).join('')}</div>`);
- if(R.length){const top=[...R].sort((a,b)=>avg(b)-avg(a))[0];P('',`<small>أحلى شي جربناه</small>${pol(top)}<h2 class="gt">${esc(top.title)}</h2><p>${stars(avg(top),24)} &nbsp;${fmt(avg(top))} من 5</p>`);
-  if(R.length>2){const lo=[...R].sort((a,b)=>avg(a)-avg(b))[0];if(lo.id!==top.id)P('',`<small>واللي ما حالفه الحظ</small>${pol(lo,'sad')}<h2 class="gt">${esc(lo.title)}</h2><p>${fmt(avg(lo))} من 5… ما نرجع له</p>`)}
+ const w=pd(sett.wed);
+ if(w&&w.getFullYear()===y){const end=Math.min(Date.now(),new Date(y,11,31,23,59).getTime());P('_blob/design/us-bg.jpg',`<small>أول سنة لنا مع بعض</small><div class="huge gt">${cnt(Math.max(1,Math.floor((end-w)/864e5)))}</div><p>يوم من ${esc(fdate(sett.wed))}… وكل يوم أحلى من اللي قبله</p>`)}
+ else if(w&&w.getFullYear()<y){const end=Math.min(Date.now(),new Date(y,11,31,23,59).getTime());P('_blob/design/us-bg.jpg',`<small>صار لنا مع بعض</small><div class="huge gt">${cnt(Math.floor((end-w)/864e5))}</div><p>يوم… وكل يوم أحلى من اللي قبله</p>`)}
+ if(D.length||PH.length)P('_blob/design/hero2.jpg',`<small>هالسنة عشنا</small><div class="huge gt">${cnt(D.length)}</div><p>ذكرى مع بعض${PH.length?` و${PH.length} صورة`:''}</p><div class="cats">${Object.keys(CATS).map(k=>`<div>${IC[k]}<b>${cnt(D.filter(i=>i.cat===k).length)}</b>${CATS[k]}</div>`).join('')}</div>`);
+ const DD=D.filter(i=>i.date).sort((a,b)=>a.date.localeCompare(b.date));
+ if(DD.length>1)P('',`<small>أول ذكرى سجلناها هالسنة</small>${pol(DD[0])}<p>${esc(fdate(DD[0].date))}</p>`);
+ const mc={};D.forEach(i=>{const d=iDate(i);if(d)mc[d.slice(5,7)]=(mc[d.slice(5,7)]||0)+1});PH.forEach(p=>{mc[p.date.slice(5,7)]=(mc[p.date.slice(5,7)]||0)+1});
+ const bm=Object.entries(mc).sort((a,b)=>b[1]-a[1])[0];
+ if(bm&&Object.keys(mc).length>1){let mn=bm[0];try{mn=new Date(y,+bm[0]-1,1).toLocaleDateString('ar-u-ca-gregory',{month:'long'})}catch(e){}P('_blob/design/night.jpg',`<small>أحلى شهر عندنا</small><h2 class="gt" style="font-size:clamp(60px,18vw,96px)">${esc(mn)}</h2><p>${bm[1]} ذكرى وصورة في شهر واحد</p>`)}
+ const sr=D.filter(i=>i.cat==='series'),mv=D.filter(i=>i.cat==='movie'),eps=sr.reduce((s,i)=>s+(+i.ep||0),0),hrs=Math.round(eps*45/60+mv.length*2);
+ if(hrs>0)P('',`<small>قعدنا قدام الشاشة</small><div class="huge gt">${cnt(hrs)}</div><p>ساعة مع بعض</p><p style="color:#d9bc84">${[sr.length&&sr.length+' مسلسل',mv.length&&mv.length+' فيلم',eps&&eps+' حلقة'].filter(Boolean).join(' · ')}</p>`);
+ const best=arr=>[...arr].filter(both).sort((a,b)=>avg(b)-avg(a)||(b.createdAt||0)-(a.createdAt||0))[0];
+ const tw=best([...sr,...mv]);if(tw)P('',`<small>أحلى شي شفناه</small>${pol(tw)}<h2 class="gt">${esc(tw.title)}</h2><p>${stars(avg(tw),24)} &nbsp;${fmt(avg(tw))} من 5</p>`);
+ const tp=best(D.filter(i=>i.cat==='rest'||i.cat==='cafe'));if(tp)P('',`<small>${tp.cat==='cafe'?'أحلى كوفي رحناه':'أحلى مطعم رحناه'}</small>${pol(tp)}<h2 class="gt">${esc(tp.title)}</h2><p>${stars(avg(tp),24)} &nbsp;${fmt(avg(tp))} من 5</p>${tp.dish?`<p style="color:#d9bc84">وأحلى طلب: ${esc(tp.dish)}</p>`:''}`);
+ if(R.length>2){const lo=[...R].sort((a,b)=>avg(a)-avg(b))[0];if(lo.id!==tw?.id&&lo.id!==tp?.id&&avg(lo)<3.5)P('',`<small>واللي ما حالفه الحظ</small>${pol(lo,'sad')}<h2 class="gt">${esc(lo.title)}</h2><p>${fmt(avg(lo))} من 5… ما نرجع له</p>`)}
+ if(R.length>=3){const pct=Math.round(R.filter(i=>Math.abs(i.r.a-i.r.b)<=.5).length/R.length*100),fg=[...R].sort((a,b)=>Math.abs(b.r.a-b.r.b)-Math.abs(a.r.a-a.r.b))[0],fd=Math.abs(fg.r.a-fg.r.b);
+  P('',`<small>ذوقنا واحد؟</small><div class="huge gt">${cnt(pct)}<span style="font-size:.5em">%</span></div><p>من تقييماتنا متقاربة</p>${fd>=2?`<p style="color:#d9bc84;margin-top:14px">وأكثر شي اختلفنا عليه: <b>${esc(fg.title)}</b><br>${esc(nm('a'))} ${fmt(fg.r.a)}★ · ${esc(nm('b'))} ${fmt(fg.r.b)}★</p>`:''}`);
   const sa=R.reduce((s,i)=>s+i.r.a,0)/R.length,sb=R.reduce((s,i)=>s+i.r.b,0)/R.length;if(Math.abs(sa-sb)>=.1){const h=sa<sb?'a':'b';P('_blob/design/night.jpg',`<small>أقسى ناقد فينا</small><h2 class="gt" style="font-size:clamp(52px,15vw,80px)">${esc(nm(h))}</h2><div class="vs"><div><b class="gt">${fmt(sa)}</b><span>${esc(nm('a'))}</span></div><i>ضد</i><div><b class="gt">${fmt(sb)}</b><span>${esc(nm('b'))}</span></div></div><p>متوسط التقييم من 5</p>`)}}
- const cc={};comments.forEach(c=>cc[c.item]=(cc[c.item]||0)+1);const tc=Object.entries(cc).sort((a,b)=>b[1]-a[1])[0];const ti=tc&&items.find(i=>i.id===tc[0]);
+ const ca=k=>D.filter(i=>i.by===k).length+PH.filter(p=>p.by===k).length,A1=ca('a'),B1=ca('b');
+ const CY=comments.filter(c=>c.at&&inY(ds(new Date(c.at)))),cA=CY.filter(c=>c.by==='a').length,cB=CY.filter(c=>c.by==='b').length;
+ if(A1+B1>1){const wn=A1===B1?null:(A1>B1?'a':'b');P('_blob/design/hero2.jpg',`<small>مين ${A1+B1?'أضاف أكثر':''}؟</small><h2 class="gt" style="font-size:clamp(48px,14vw,72px)">${wn?esc(nm(wn))+' 👑':'متعادلين'}</h2>${vs(A1,B1,'ذكرى وصورة')}${cA+cB?`<p style="color:#d9bc84;margin-top:12px">${cA===cB?`وتعليقاتكم متساوية: ${cA} لكل واحد`:`وأكثر واحد يسولف بالتعليقات: <b>${esc(nm(cA>cB?'a':'b'))}</b> (${Math.max(cA,cB)} تعليق)`}</p>`:''}`)}
+ const cc={};CY.forEach(c=>cc[c.item]=(cc[c.item]||0)+1);const tc=Object.entries(cc).sort((a,b)=>b[1]-a[1])[0],ti=tc&&tc[1]>1&&items.find(i=>i.id===tc[0]);
  if(ti)P('',`<small>أكثر ذكرى سولفنا عنها</small>${pol(ti)}<p>${tc[1]} تعليق</p>`);
- const w=pd(sett.wed);if(w)P('_blob/design/us-bg.jpg',`<small>صار لنا مع بعض</small><div class="huge gt">${cnt(Math.floor((new Date()-w)/864e5))}</div><p>يوم… وكل يوم أحلى من اللي قبله</p>`);
+ const AD=Object.keys(acts).filter(k=>inY(k)&&acts[k].a&&acts[k].b).sort();let bst=0,run=0,prv=null;AD.forEach(k=>{const c=pd(k);run=prv&&Math.round((c-prv)/864e5)===1?run+1:1;bst=Math.max(bst,run);prv=c});
+ if(AD.length>=3)P('',`<small>دخلنا الدفتر مع بعض</small><div class="huge gt">${cnt(AD.length)}</div><p>يوم كامل</p>${bst>=3?`<div class="sbig" style="margin:10px auto">${FLAME}<b>${bst}</b></div><p style="color:#d9bc84">أطول ستريك: ${bst} يوم ورا بعض</p>`:''}`);
+ let qa=0,qb=0,qn=0;Object.entries(qdocs).forEach(([d,doc])=>{if(!inY(d))return;const a=qScore(doc,'a'),b=qScore(doc,'b');if(a!=null){qa+=a;qb+=b;qn++}});
+ if(qn){const wn=qa===qb?null:(qa>qb?'a':'b');P('',`<small>مين يعرف الثاني أكثر؟</small><h2 class="gt" style="font-size:clamp(48px,14vw,72px)">${wn?esc(nm(wn)):'تعادل'}</h2>${vs(qa,qb,`إجابة صح في ${qn} جولة`)}`)}
+ const tA=tStats('a').pts,tB=tStats('b').pts;if(tA||tB){const wn=tA===tB?null:(tA>tB?'a':'b');P('',`<small>بطل المهمات</small><h2 class="gt" style="font-size:clamp(48px,14vw,72px)">${wn?esc(nm(wn)):'تعادل'}</h2>${vs(tA,tB,'نقطة مهمات')}`)}
  const OS=songs.find(x=>x.ours);if(OS)P('',`<small>أغنيتنا</small><div class="vinyl spin" style="width:min(58vw,230px);margin:14px 0"><div class="lab"><svg viewBox="0 0 24 24">${HP}</svg></div></div><h2 class="gt">${esc(OS.title)}</h2><p>${esc(OS.artist||'')}</p>`);
- const SB=streak().best;if(SB>=3)P('',`<small>أطول ستريك لنا</small><div class="sbig" style="margin:10px auto">${FLAME}<b>${SB}</b></div><h2 class="gt">${SB} يوم ورا بعض</h2><p>ولا يوم فوّتناه</p>`);
- const tA=tStats('a').pts,tB=tStats('b').pts;if(tA||tB){const wn=tA===tB?null:(tA>tB?'a':'b');P('',`<small>بطل المهمات</small><h2 class="gt" style="font-size:clamp(48px,14vw,72px)">${wn?esc(nm(wn)):'تعادل'}</h2><div class="vs"><div><b class="gt">${cnt(tA)}</b><span>${esc(nm('a'))}</span></div><i>ضد</i><div><b class="gt">${cnt(tB)}</b><span>${esc(nm('b'))}</span></div></div><p>نقطة مهمات</p>`)}
- const dn=dreams.filter(d=>d.done).length,mt=items.filter(i=>i.votes?.a==='yes'&&i.votes?.b==='yes').length;if(dn||mt)P('_blob/design/wish-bg.jpg',`<small>وكمان</small>${dn?`<div class="huge gt" style="font-size:96px">${cnt(dn)}</div><p>حلم تحقق</p>`:''}${mt?`<p style="margin-top:10px"><b class="gt" style="font:700 46px 'Amiri'">${mt}</b><br>مرة قلوبنا اتفقت بالسحب</p>`:''}`);
- P('_blob/design/intro2.jpg',`<small>والقادم</small><h2 class="gt" style="font-size:clamp(46px,13vw,70px)">أحلى بإذن الله</h2><div class="nms"><b class="gt">${esc(nm('b'))}</b><img src="_blob/design/heart2.webp" alt=""><b class="gt">${esc(nm('a'))}</b></div>`);
+ const dn=dreams.filter(d=>d.done&&inY(d.doneAt)).length;if(dn)P('_blob/design/wish-bg.jpg',`<small>وكمان</small><div class="huge gt" style="font-size:96px">${cnt(dn)}</div><p>حلم تحقق هالسنة</p>`);
+ if(PH.length>=3){const n=Math.min(9,PH.length),pick=Array.from({length:n},(_,k)=>PH[Math.floor(k*PH.length/n)]).reverse();P('',`<small>لقطات من سنتنا</small><div class="wcol c${n>=9?9:n>=6?6:3}">${pick.slice(0,n>=9?9:n>=6?6:3).map((p,k)=>`<div style="--r:${(k%3-1)*3}deg"><img src="${esc(p.src)}" alt=""></div>`).join('')}</div>`)}
+ const ny=y+1;P('_blob/design/intro2.jpg',`<small>وسنة ${ny}</small><h2 class="gt" style="font-size:clamp(46px,13vw,70px)">أحلى بإذن الله</h2><div class="nms"><b class="gt">${esc(nm('b'))}</b><img src="_blob/design/heart2.webp" alt=""><b class="gt">${esc(nm('a'))}</b></div>${me&&!nyOpen(ny)?`<button class="wnyb" data-nyw="${ny}">💌 ${nyl[ny+'_'+me]?'رسالتك لرأس السنة جاهزة':'اكتب رسالة تنفتح الساعة ١٢'}</button>`:''}`);
  return S;
 }
+
 function countUp(root){root.querySelectorAll('.cnt').forEach(el=>{const n=+el.dataset.n,t0=performance.now()+500,D=1300;if(calm()||!n){el.textContent=n.toLocaleString('en');return}const f=t=>{const k=Math.min(1,Math.max(0,(t-t0)/D)),e=1-Math.pow(1-k,3);el.textContent=Math.round(n*e).toLocaleString('en');if(k<1&&!$('wrap').classList.contains('hide'))requestAnimationFrame(f)};requestAnimationFrame(f)})}
 function wShow(i){clearTimeout(wT);if(i<0)i=0;if(i>=wS.length){closeWrap();return}wI=i;$('wsl').innerHTML=wS[i]+(i===0?'<div class="tap">المس يسار للتالي · يمين للسابق</div>':'');countUp($('wsl'));$('wbars').innerHTML=wS.map((_,k)=>`<span class="${k<i?'done':k===i?'cur':''}"><i></i></span>`).join('');if(i===wS.length-1)setTimeout(()=>burst($('wsl').querySelector('h2'),30,true),900);wT=setTimeout(()=>wShow(wI+1),6500)}
-function openWrap(){wS=buildWrap();$('wrap').classList.remove('hide');if(musPref())Music.start();wShow(0)}
+function openWrap(y){wS=buildWrap(typeof y==='number'?y:undefined);$('wrap').classList.remove('hide');if(musPref())Music.start();wShow(0)}
 function closeWrap(){clearTimeout(wT);$('wrap').classList.add('hide')}
-$('wrapBtn').onclick=openWrap;$('wx').onclick=e=>{e.stopPropagation();closeWrap()};
-$('wrap').addEventListener('click',e=>{if(e.target.closest('#wx'))return;const x=e.clientX/innerWidth;wShow(x<.35?wI+1:x>.65?wI-1:wI+1)});
+$('wrapBtn').onclick=()=>openWrap(wrapYear());$('wx').onclick=e=>{e.stopPropagation();closeWrap()};
+$('wrap').addEventListener('click',e=>{if(e.target.closest('#wx'))return;if(e.target.closest('[data-nyw]')){closeWrap();return}const x=e.clientX/innerWidth;wShow(x<.35?wI+1:x>.65?wI-1:wI+1)});
 
 
 /* ---------- streak ---------- */
@@ -1567,7 +1702,7 @@ function renderHero(){
  const n=me&&sett['note_'+other()];$('noteDot').classList.toggle('hide',!(n&&n.at>noteRead()));
 }
 function renderHome(){
- renderTogether();renderEvents();renderAppts();renderOTD();renderDaily();renderTasks();renderQuiz();renderSpy();renderStrip();
+ renderTogether();renderEvents();renderAppts();renderNY();renderOTD();renderDaily();renderTasks();renderQuiz();renderSpy();renderStrip();
  const n=me&&sett['note_'+other()],L1=$('letter');
  if(n&&n.at>noteRead()){L1.classList.remove('hide');L1.innerHTML=`${HEART}<div><b>وصلتك رسالة من ${esc(nm(other()))}</b><span>اضغط عشان تفتحها</span></div>`}else L1.classList.add('hide');
  const done=items.filter(i=>i.status!=='wish');
@@ -1646,6 +1781,7 @@ $('spinBtn').onclick=()=>{
 function renderStats(){
  document.querySelectorAll('[data-utab]').forEach(b=>b.classList.toggle('on',b.dataset.utab===utab));['story','tasks','album','dreams','songs','caps'].forEach(k=>$('u-'+k).classList.toggle('hide',k!==utab));
  if(utab==='dreams')return renderDreams();if(utab==='album')return renderAlbum();if(utab==='tasks')return renderTLog();if(utab==='songs')return renderSongs();if(utab==='caps')return renderCaps();
+ {const ys=wrapYears();$('wrapT').textContent='ملخص سنتنا '+wrapYear();$('wrapYs').innerHTML=ys.filter(y=>y!==wrapYear()).map(y=>`<button data-wrapgo="${y}">ملخص ${y}</button>`).join('')}
  const done=items.filter(i=>i.status!=='wish'),R=done.filter(shown);
  const byCat=Object.keys(CATS).map(k=>[k,done.filter(i=>i.cat===k).length]),mx=Math.max(1,...byCat.map(x=>x[1]));
  let gp={a:0,b:0},exact={a:0,b:0};R.forEach(i=>{['a','b'].forEach(k=>{const o=k==='a'?'b':'a',p=pts(i.guess?.[k],i.r[o]);if(p!=null){gp[k]+=p;if(p===3)exact[k]++}})});
@@ -1808,6 +1944,7 @@ $('noteForm').onsubmit=async e=>{e.preventDefault();const t=$('n-text').value.tr
 
 /* ---------- events ---------- */
 document.addEventListener('click',async e=>{
+ {const w=e.target.closest('[data-wrapgo]');if(w){openWrap(+w.dataset.wrapgo);return}const nw=e.target.closest('[data-nyw]');if(nw&&me&&db){const Y=+nw.dataset.nyw;if(nyOpen(Y)&&nyl[Y+'_'+other()])nyRead(Y);else if(!nyOpen(Y))nyWrite(Y);return}const nr=e.target.closest('[data-nyr]');if(nr){nyRead(+nr.dataset.nyr);return}const nd=e.target.closest('[data-nyrd]');if(nd){const[y,b]=nd.dataset.nyrd.split('|');nyRead(+y,b);return}}
  const T=e.target;let x;
  if(x=T.closest('[data-rev]')){e.stopPropagation();const id=x.dataset.rev;seen[id]=1;LS.set('seen',seen);const it0=items.find(i=>i.id===id);if(it0)it0.rev={...(it0.rev||{}),[me]:true};if(db&&me)patch(id,d=>{d.rev={...(d.rev||{}),[me]:true}},true).catch(()=>{});render();const c=document.querySelector(`.card[data-id="${CSS.escape(id)}"] .cb`);if(c){c.classList.add('flip');buzz([15,30,15]);setTimeout(()=>burst(c,22,true),350)}return}
  if(x=T.closest('[data-close]')){close(x.dataset.close);return}
@@ -1913,7 +2050,7 @@ const tm=setTimeout(()=>{if(!loaded&&window.__ready){loaded=true;render();toast(
  db.collection('photos').onSnapshot(s=>{photos=s.docs.map(d=>({...d.data(),id:d.data().id||d.id}));if(view==='stats'&&utab==='album')renderAlbum();if(view==='home'){renderStrip();renderOTD()}},()=>{});
  db.collection('songs').onSnapshot(s=>{songs=s.docs.map(d=>({...d.data(),id:d.data().id||d.id}));if(view==='stats'&&utab==='songs')renderSongs()},()=>{});
  db.collection('dreams').onSnapshot(s=>{dreams=s.docs.map(d=>({...d.data(),id:d.data().id||d.id}));if(view==='stats')renderStats()},()=>{});
- db.collection('capsules').onSnapshot(s=>{caps=s.docs.map(d=>({...d.data(),id:d.data().id||d.id}));if(view==='stats')renderStats()},()=>{});
+ db.collection('capsules').onSnapshot(s=>{caps=s.docs.map(d=>({...d.data(),id:d.data().id||d.id}));if(view==='stats')renderStats()},()=>{});db.collection('nyl').onSnapshot(s=>{const o={};s.docs.forEach(d=>{const x=d.data();o[x.id||d.id]=x});nyl=o;if(view==='home')renderNY();if(view==='stats'&&utab==='caps')renderCaps()},()=>{});
  db.doc('daily/'+today()).onSnapshot(s=>{daily=s.exists?{...s.data()}:{};if(view==='home')renderDaily()},()=>{});
  db.collection('comments').onSnapshot(s=>{comments=s.docs.map(d=>({...d.data(),id:d.data().id||d.id}));if(view!=='night')render();else if(detailId)renderDetail()},()=>{});
  db.doc('meta/settings').onSnapshot(s=>{if(s.metadata?.fromCache&&!s.exists)return;sett=s.exists?{...s.data()}:{};names={a:sett.a||'هو',b:sett.b||'هي'};settLoaded=true;resolveMe();if(view==='night'&&ntab==='swipe')renderHero();else render()},()=>{settLoaded=true;resolveMe()});
